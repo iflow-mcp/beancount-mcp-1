@@ -1,0 +1,6 @@
+2025-01-01 open Assets:Cash
+2025-01-01 open Expenses:Food
+
+2025-01-02 * "Grocery shopping"
+  Assets:Cash     -50.00 USD
+  Expenses:Food    50.00 USD

@@ -1,5 +1,5 @@
 [project]
-name = "beancount-mcp"
+name = "iflow-mcp-beancount-mcp"
 version = "0.1.1"
 description = "Beancount Model Context Protocol Server"
 requires-python = ">=3.10"
@@ -23,6 +23,9 @@ target-version = ["py38"]
 
 [tool.isort]
 profile = "black"
+
+[tool.hatch.build.targets.wheel]
+packages = ["beancount_mcp"]
 
 [build-system]
 requires = ["hatchling"]
